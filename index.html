@@ -7,29 +7,18 @@
   <meta name="description" content="Desarrollador full-stack basado en Oaxaca, México. Apps con impacto real, IA y tecnología cultural.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ══ PRELOADER ══ -->
-  <div id="preloader">
-    <div id="pre-logo"></div>
-    <div class="pre-bar-row">
-      <div class="pre-bar"><div id="pre-fill"></div></div>
-      <span id="pre-num">0%</span>
-    </div>
-  </div>
-
-  <!-- ══ OVERLAYS ══ -->
-  <div class="grain"            aria-hidden="true"></div>
-  <div id="scroll-progress"    aria-hidden="true"></div>
-  <canvas id="bg-canvas"       aria-hidden="true"></canvas>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
   <!-- ══ NAV ══ -->
   <nav id="navbar">
     <a href="#hero" class="nav-logo">FX</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#about">Sobre mí</a></li>
       <li><a href="#projects">Proyectos</a></li>
       <li><a href="#certs">Certificados</a></li>
@@ -38,6 +27,10 @@
     <div class="nav-status">
       <span class="status-dot"></span>Disponible
     </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+    </button>
   </nav>
 
   <!-- ══ HERO ══ -->
@@ -105,11 +98,6 @@
 
   <!-- ══ ABOUT ══ -->
   <section id="about">
-    <div class="section-eyebrow">
-      <span class="ey-num">00</span>
-      <span class="ey-label">Sobre mí</span>
-    </div>
-
     <div class="about-layout">
       <div class="about-left">
         <h2 class="section-title">
@@ -156,10 +144,6 @@
 
   <!-- ══ PROJECTS ══ -->
   <section id="projects">
-    <div class="section-eyebrow">
-      <span class="ey-num">01</span>
-      <span class="ey-label">Proyectos</span>
-    </div>
     <h2 class="section-title">
       <div class="tl"><span>LO QUE</span></div>
       <div class="tl"><span>HE CONSTRUIDO</span></div>
@@ -227,10 +211,6 @@
 
   <!-- ══ CERTS ══ -->
   <section id="certs">
-    <div class="section-eyebrow">
-      <span class="ey-num">02</span>
-      <span class="ey-label">Formación</span>
-    </div>
     <h2 class="section-title">
       <div class="tl"><span>CERTIFICADOS</span></div>
       <div class="tl"><span>&amp; APRENDIZAJES</span></div>
@@ -284,11 +264,6 @@
 
   <!-- ══ CONTACT ══ -->
   <section id="contact">
-    <div class="section-eyebrow">
-      <span class="ey-num">03</span>
-      <span class="ey-label">Contacto</span>
-    </div>
-
     <a href="mailto:zaid@example.com" class="section-title contact-big">
       <div class="tl"><span>¿TRABAJAMOS</span></div>
       <div class="tl"><span>JUNTOS?</span></div>
