@@ -358,17 +358,19 @@ section {
   display: flex;
   align-items: center;
   gap: 30px;
-  width: max-content;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0 24px;
   color: rgba(255, 255, 255, .78);
-  font-size: .75rem;
+  font-size: .78rem;
   font-weight: 650;
   letter-spacing: .08em;
   text-transform: uppercase;
-  animation: marquee 36s linear infinite;
 }
 
 .mq-track em {
-  color: #a7d2c1;
+  color: #d3e8df;
   font-style: normal;
 }
 
@@ -514,9 +516,9 @@ section + section {
   padding: 16px 18px;
   background: rgba(255, 255, 255, .94);
   color: var(--muted-strong);
-  font-size: .68rem;
+  font-size: .72rem;
   font-weight: 700;
-  letter-spacing: .08em;
+  letter-spacing: .03em;
 }
 
 .project-feat {
@@ -570,7 +572,7 @@ section + section {
   border-radius: 999px;
   background: var(--surface-soft);
   color: var(--green-dark);
-  font-size: .65rem;
+  font-size: .69rem;
   font-weight: 700;
   letter-spacing: .04em;
 }
@@ -678,7 +680,7 @@ section + section {
 .pr-cat,
 .pr-stack {
   color: var(--muted);
-  font-size: .72rem;
+  font-size: .75rem;
 }
 
 .pr-link {
@@ -746,14 +748,17 @@ section + section {
 
 .cc-icon {
   margin-bottom: 18px;
-  font-size: 1.5rem;
-  filter: saturate(.7);
+  color: var(--green);
+  font-family: "Sora", sans-serif;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
 }
 
 .cc-provider {
   margin-bottom: 6px;
   color: var(--green);
-  font-size: .68rem;
+  font-size: .72rem;
   font-weight: 750;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -802,7 +807,7 @@ section + section {
 
 .contact-sub {
   max-width: 520px;
-  color: rgba(255, 255, 255, .68);
+  color: rgba(255, 255, 255, .82);
   font-size: 1rem;
   line-height: 1.75;
 }
@@ -844,7 +849,7 @@ footer {
   justify-content: space-between;
   border-top: 1px solid rgba(255, 255, 255, .12);
   background: var(--green-dark);
-  color: rgba(255, 255, 255, .62);
+  color: rgba(255, 255, 255, .82);
 }
 
 .ft-text {
