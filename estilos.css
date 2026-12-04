@@ -312,7 +312,7 @@
   .project-card:hover .project-title { color: var(--jade); }
   .project-desc {
     font-size: .9rem; line-height: 1.75;
-    color: #7070808;  color: #808090;
+    color: #808090;
     margin-bottom: 1.5rem;
   }
   .tech-row {
